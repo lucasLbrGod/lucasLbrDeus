@@ -1,4 +1,4 @@
-# Olá, mundo! 👋 Eu sou [Seu Nome]
+# Olá, mundo! Eu sou Lucas Rosa
 
 Sou um Desenvolvedor Front-end e Back-end focado em construir soluções eficientes e escaláveis.
 
